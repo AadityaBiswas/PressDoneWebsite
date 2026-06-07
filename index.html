@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Press Done — A Tactile Task Timer</title>
+  <meta name="description" content="Press Done is a minimal task execution app. Add a task, set the time, start working, press done. Join the waitlist to get early access." />
+  <meta name="theme-color" content="#C2C3C3" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════ HERO ═══════════════════ -->
+  <section id="hero" class="hero">
+    <div class="hero__inner">
+      <p class="hero__eyebrow">Beta testing open with <span id="seats-left">21</span> seats left and <span id="active-seats">179</span> active seats</p>
+      <h1 class="hero__title">Press Done</h1>
+      <p class="hero__subtitle">A tactile task timer for people who want to execute, not endlessly organize.</p>
+      <p class="hero__tagline">Add a task. Set the time. Start working. Press done.</p>
+      <div class="hero__cta" id="hero-cta">
+        <button class="btn-waitlist" id="hero-btn" type="button" aria-label="Join waitlist">Join waitlist</button>
+        <form class="waitlist-form" id="hero-form" aria-label="Waitlist signup">
+          <input type="email" class="waitlist-input" id="hero-email" placeholder="Enter your email" aria-label="Email address" autocomplete="email" required />
+          <button type="submit" class="waitlist-submit" aria-label="Submit email">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          </button>
+        </form>
+        <p class="waitlist-msg" id="hero-msg"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ HOW IT WORKS ═══════════════════ -->
+  <section id="steps" class="steps">
+    <div class="steps__inner">
+      <h2 class="steps__heading">How it works</h2>
+      <div class="steps__flow">
+        <div class="flow-step">
+          <div class="flow-step__marker"><span class="flow-step__num">1</span></div>
+          <div class="flow-step__content">
+            <h3 class="flow-step__title">Capture the task</h3>
+            <p class="flow-step__desc">Type it. Don't overthink it. One task, one line.</p>
+          </div>
+        </div>
+        <div class="flow-step">
+          <div class="flow-step__marker"><span class="flow-step__num">2</span></div>
+          <div class="flow-step__content">
+            <h3 class="flow-step__title">Set the estimate</h3>
+            <p class="flow-step__desc">How long do you think it will take? Be honest.</p>
+          </div>
+        </div>
+        <div class="flow-step">
+          <div class="flow-step__marker"><span class="flow-step__num">3</span></div>
+          <div class="flow-step__content">
+            <h3 class="flow-step__title">Start the timer</h3>
+            <p class="flow-step__desc">The clock runs. You work. No distractions.</p>
+          </div>
+        </div>
+        <div class="flow-step">
+          <div class="flow-step__marker"><span class="flow-step__num">4</span></div>
+          <div class="flow-step__content">
+            <h3 class="flow-step__title">See the real time</h3>
+            <p class="flow-step__desc">Compare estimate vs. actual. Learn your patterns.</p>
+          </div>
+        </div>
+        <div class="flow-step">
+          <div class="flow-step__marker"><span class="flow-step__num">5</span></div>
+          <div class="flow-step__content">
+            <h3 class="flow-step__title">Press done</h3>
+            <p class="flow-step__desc">Feel it. The task is finished. Move on.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ INTENTION ═══════════════════ -->
+  <section id="intention" class="intention">
+    <div class="intention__inner">
+      <div class="intention__card">
+        <h2 class="intention__title">Built for execution.</h2>
+        <p class="intention__text">Press Done is intentionally minimal. No dashboards. No clutter. No fake productivity. Just one task, one timer, one clear action: finish.</p>
+        <div class="intention__features">
+          <span class="intention__tag">No dashboards</span>
+          <span class="intention__tag">No labels</span>
+          <span class="intention__tag">No folders</span>
+          <span class="intention__tag">No noise</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ FINAL CTA ═══════════════════ -->
+  <section id="final-cta" class="final-cta">
+    <div class="final-cta__inner">
+      <h2 class="final-cta__title">Get early access</h2>
+      <p class="final-cta__desc">One task. One timer. One press.</p>
+      <div class="final-cta__action" id="final-cta-block">
+        <button class="btn-waitlist" id="final-btn" type="button" aria-label="Join waitlist">Join waitlist</button>
+        <form class="waitlist-form" id="final-form" aria-label="Waitlist signup">
+          <input type="email" class="waitlist-input" id="final-email" placeholder="Enter your email" aria-label="Email address" autocomplete="email" required />
+          <button type="submit" class="waitlist-submit" aria-label="Submit email">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          </button>
+        </form>
+        <p class="waitlist-msg" id="final-msg"></p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2026 Press Done</p>
+  </footer>
+
+  <!-- Firebase SDK (modular, CDN) -->
+  <script type="module">
+    import { initializeApp } from 'https://www.gstatic.com/firebasejs/11.8.1/firebase-app.js';
+    import { getFirestore, collection, addDoc } from 'https://www.gstatic.com/firebasejs/11.8.1/firebase-firestore.js';
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyCawtle6G1fL_1gp8ohGwophie9oi_tWR8",
+      authDomain: "pressdone-92fcb.firebaseapp.com",
+      projectId: "pressdone-92fcb",
+      storageBucket: "pressdone-92fcb.firebasestorage.app",
+      messagingSenderId: "244411266428",
+      appId: "1:244411266428:web:dcf09b806cdad7599a20f9",
+      measurementId: "G-325S7ZL8J4"
+    };
+
+    const app = initializeApp(firebaseConfig);
+    const db = getFirestore(app);
+
+    window._firestore = db;
+    window._waitlistCollection = 'waitlist_emails';
+    window._addDoc = addDoc;
+    window._collection = collection;
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
